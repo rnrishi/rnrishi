@@ -1,7 +1,7 @@
 
 <!-- ![Profile Picture](profile_picture.jpg) -->
 ## About me
-- **Name:** Rishi Namdev Aka Code-demon-99
+- **Name:** Rishi Namdev
 - **Job Title:** AI Engineer
 - **Company:** BitVivid Solutions PVT. LTD.
 
